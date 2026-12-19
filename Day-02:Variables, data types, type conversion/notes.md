@@ -91,8 +91,8 @@ variable_name = value
 ### Examples
 
 ```python
-name = "Nagarjuna"
-age = 35
+name = "Sreenivas"
+age = 40
 salary = 50000
 experience = 10
 ```
