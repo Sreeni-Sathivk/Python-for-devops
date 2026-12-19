@@ -1,7 +1,5 @@
 Day 2 – Variables and Data Types in Python
 
-Topics:
-
 What is a variable?
 
 How to create variables.
