@@ -1,13 +1,5 @@
 # Day 6 – Python Tuples, Sets and Dictionaries
 
-
-
-30-Day Python for DevOps Engineer Course
-
-Beginner level
-
-
-
 Today we'll learn three important Python data structures:
 
 1. **Tuples** – store ordered data that should not be changed.
