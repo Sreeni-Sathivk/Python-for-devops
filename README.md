@@ -1,4 +1,4 @@
-    Complete 30-day Python syllabus
+    Complete 30-day Python syllabus 
 Phase 1: Python fundamentals (Days 1–7)
 Learn Python from the absolute basics.
 Day	Topics
